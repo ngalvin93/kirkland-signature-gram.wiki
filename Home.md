@@ -8,30 +8,30 @@ Welcome to the kirkland-signature-gram wiki!
 
 # Routes
 
-## GET /
+## GET `/`
 
-## GET /[user]/
+## GET `/[user]/`
 
-## GET /login/
+## GET `/login/`
 
-## GET /register/
+## GET `/register/`
 
-## POST /register/
+## POST `/register/`
 
-## GET /success/
+## GET `/success/`
 
-## GET /error/
+## GET `/error/`
 
-## GET /accounts/edit
+## GET `/accounts/edit`
 
-## POST /accounts/edit
+## POST `/accounts/edit`
 
-## POST /upload/
+## POST `/upload/`
 
 
 # Data structures
 
-## USERS table
+## `USERS` table
 
 * user_id INTEGER PRIMARY KEY
 * first_name STRING
@@ -50,7 +50,7 @@ Welcome to the kirkland-signature-gram wiki!
 * caption STRING
 * likes INTEGER
 
-## COMMENTS table
+## `COMMENTS` table
 
 * post_id INTEGER FOREIGN
 * comment_id INTEGER PRIMARY
@@ -58,7 +58,7 @@ Welcome to the kirkland-signature-gram wiki!
 * timestamp STRING
 * comment_text STRING
 
-## LIKES table
+## `LIKES` table
 
 * like_id INTEGER PRIMARY AUTOINCREMENT
 * post_id INTEGER FOREIGN
