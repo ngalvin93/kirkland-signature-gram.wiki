@@ -8,7 +8,9 @@ Welcome to the kirkland-signature-gram wiki!
 
 # Routes
 
-## /
+## GET /
+
+## GET /[user]/
 
 ## GET /login/
 
@@ -20,13 +22,11 @@ Welcome to the kirkland-signature-gram wiki!
 
 ## GET /error/
 
-## GET /[user]/
-
 ## GET /accounts/edit
 
 ## POST /accounts/edit
 
-## POST /postgram/
+## POST /upload/
 
 
 # Data structures
