@@ -21,7 +21,26 @@ Welcome to the kirkland-signature-gram wiki!
 /postgram/
 
 
-
 # Data structures
+
+## USERS
+userid
+name
+password
+bio
+
+## POSTS
+postid
+userid
+image
+caption
+likes
+
+## COMMENTS
+postid
+userid
+timestamp
+commenttext
+
 
 # File structure
