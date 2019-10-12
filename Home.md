@@ -52,6 +52,8 @@ Welcome to the kirkland-signature-gram wiki!
 # File structure
 
 * /
+* -- app.js
+* /node_modules
 * /routes/
 * /config/
 * /public/
