@@ -2,23 +2,23 @@ Welcome to the kirkland-signature-gram wiki!
 
 # Routes
 
-/
+## /
 
-/login/
+## /login/
 
-/register/
+## /register/
 
-/success/
+## /success/
 
-/error/
+## /error/
 
-/[user]/
+## /[user]/
 
-/accounts/edit
+## /accounts/edit
 
-/accounts/password/change
+## /accounts/password/change
 
-/postgram/
+## /postgram/
 
 
 # Data structures
