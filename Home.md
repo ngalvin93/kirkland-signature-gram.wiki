@@ -31,7 +31,7 @@ Welcome to the kirkland-signature-gram wiki!
 * datecreated 
 
 ## POSTS table
-pos* tid
+* postid
 * userid
 * image
 * caption
