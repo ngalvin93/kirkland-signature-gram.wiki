@@ -16,17 +16,17 @@ Welcome to the kirkland-signature-gram wiki!
 
 ## POST /register/
 
-## /success/
+## GET /success/
 
-## /error/
+## GET /error/
 
 ## GET /[user]/
 
-## /accounts/edit
+## GET /accounts/edit
 
-## /accounts/password/change
+## POST /accounts/edit
 
-## /postgram/
+## POST /postgram/
 
 
 # Data structures
