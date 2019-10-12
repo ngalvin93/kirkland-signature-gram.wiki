@@ -32,33 +32,38 @@ Welcome to the kirkland-signature-gram wiki!
 # Data structures
 
 ## USERS table
-* user_id
-* first_name
-* last_name
-* email
-* password
-* bio
-* date_created 
-* date_updated
+
+* user_id INTEGER PRIMARY KEY
+* first_name STRING
+* last_name STRING
+* email STRING
+* password STRING
+* bio STRING
+* date_created DATE?
+* date_updated DATE?
 
 ## POSTS table
-* post_id
-* user_id
-* image
-* caption
-* likes
+
+* post_id INTEGER PRIMARY
+* user_id INTEGER FOREIGN
+* image_path STRING
+* caption STRING
+* likes INTEGER
 
 ## COMMENTS table
-* post_id
-* comment_id
-* user_id
-* timestamp
-* comment_text
+
+* post_id INTEGER FOREIGN
+* comment_id INTEGER PRIMARY
+* user_id INTEGER FOREIGN
+* timestamp STRING
+* comment_text STRING
 
 ## LIKES table
-* post_id
-* user_id
-* date_created
+
+* like_id INTEGER PRIMARY AUTOINCREMENT
+* post_id INTEGER FOREIGN
+* user_id INTEGER FOREIGN
+* date_created DATE?
 
 # File structure
 
