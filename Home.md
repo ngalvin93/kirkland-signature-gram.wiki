@@ -50,3 +50,12 @@ Welcome to the kirkland-signature-gram wiki!
 * date_created
 
 # File structure
+
+* /
+* /routes/
+* /config/
+* /public/
+* /db/
+* /migrations/
+* /seeds/
+* /templates/
