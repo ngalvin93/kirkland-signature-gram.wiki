@@ -42,7 +42,7 @@ Welcome to the kirkland-signature-gram wiki!
 * date_created DATE?
 * date_updated DATE?
 
-## POSTS table
+## `POSTS` table
 
 * post_id INTEGER PRIMARY
 * user_id INTEGER FOREIGN
@@ -82,3 +82,6 @@ Welcome to the kirkland-signature-gram wiki!
 * /migrations/
 * /seeds/
 * /templates/
+* /views/
+* * nav
+
