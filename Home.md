@@ -25,10 +25,13 @@ Welcome to the kirkland-signature-gram wiki!
 
 ## USERS table
 * user_id
-* name
+* first_name
+* last_name
+* email
 * password
 * bio
 * date_created 
+* date_updated
 
 ## POSTS table
 * post_id
