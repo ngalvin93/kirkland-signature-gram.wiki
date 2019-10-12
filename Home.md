@@ -28,6 +28,7 @@ userid
 name
 password
 bio
+datecreated 
 
 ## POSTS
 postid
