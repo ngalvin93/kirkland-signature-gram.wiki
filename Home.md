@@ -24,25 +24,29 @@ Welcome to the kirkland-signature-gram wiki!
 # Data structures
 
 ## USERS table
-* userid
+* user_id
 * name
 * password
 * bio
-* datecreated 
+* date_created 
 
 ## POSTS table
-* postid
-* userid
+* post_id
+* user_id
 * image
 * caption
 * likes
 
 ## COMMENTS table
-* postid
-* userid
+* post_id
+* comment_id
+* user_id
 * timestamp
-* commenttext
+* comment_text
 
 ## LIKES table
+* post_id
+* user_id
+* date_created
 
 # File structure
