@@ -10,15 +10,17 @@ Welcome to the kirkland-signature-gram wiki!
 
 ## /
 
-## /login/
+## GET /login/
 
-## /register/
+## GET /register/
+
+## POST /register/
 
 ## /success/
 
 ## /error/
 
-## /[user]/
+## GET /[user]/
 
 ## /accounts/edit
 
