@@ -77,10 +77,14 @@
 * * posts.js
 * /config/
 * /public/
-* /db/
+* /public/assets/
+* /db/ 
 * /migrations/
 * /seeds/
-* /templates/
 * /views/
-* * nav
+* * index.pug
+* * login.pug
+* * upload.pug
+* * error.pug
+* * nav.pug
 
