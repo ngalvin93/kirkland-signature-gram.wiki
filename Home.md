@@ -1,3 +1,17 @@
+This Instagram clone by
+
+# Technologies
+
+| Objective                 | Technology |
+|---------------------------|------------|
+| Runtime                   | Node       |
+| App framework             | Express    |
+| File upload               | Multer     |
+| Authentication middleware | Passport   |
+| Templating language       | Pug        |
+| SQL database system       | PostgreSQL |
+| SQL query builder         | Knex       |
+| File storage              | AWS        |
 
 # Resources
 
