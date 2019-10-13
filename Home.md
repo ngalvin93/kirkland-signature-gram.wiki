@@ -2,16 +2,18 @@ This Instagram clone by
 
 # Technologies
 
-| Objective                 | Technology |
-|---------------------------|------------|
-| Runtime                   | Node       |
-| App framework             | Express    |
-| File upload               | Multer     |
-| Authentication middleware | Passport   |
-| Templating language       | Pug        |
-| SQL database system       | PostgreSQL |
-| SQL query builder         | Knex       |
-| File storage              | AWS        |
+
+| Objective                     | Technology |
+|-------------------------------|------------|
+| Runtime                       | Node       |
+| App framework                 | Express    |
+| Middleware: file upload       | Multer     |
+| Middleware: authentication    | Passport   |
+| Middleware: SQL query builder | Knex       |
+| SQL database system           | PostgreSQL |
+| Templating language           | Pug        |
+| File storage                  | AWS        |
+| Testing                       | Travis CI  |
 
 # Resources
 
