@@ -70,6 +70,8 @@
    * app.js
 * /node_modules
 * /routes/
+   * index.js
+   * users.js
 * /models/
    * users.js
    * likes.js
