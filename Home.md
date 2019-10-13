@@ -71,10 +71,10 @@
 * /node_modules
 * /routes/
 * /models/
- * users.js
- * likes.js
- * comments.js
- * posts.js
+  * users.js
+  * likes.js
+  * comments.js
+  * posts.js
 * /config/
 * /public/
 * /public/assets/
