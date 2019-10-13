@@ -67,7 +67,7 @@
 # File structure
 
 * /
-* * app.js
+   * app.js
 * /node_modules
 * /routes/
 * /models/
@@ -82,9 +82,9 @@
 * /migrations/
 * /seeds/
 * /views/
-* * index.pug
-* * login.pug
-* * upload.pug
-* * error.pug
-* * nav.pug
+   * index.pug
+   * login.pug
+   * upload.pug
+   * error.pug
+   * nav.pug
 
