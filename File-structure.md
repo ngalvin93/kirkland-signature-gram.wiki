@@ -14,14 +14,18 @@
    * posts.js
 * /config/
 * /public/
-* /public/assets/
+   * /javascripts/
+   * /stylesheets/
 * /db/ 
 * /migrations/
 * /seeds/
 * /views/
-   * index.pug
-   * login.pug
-   * upload.pug
-   * error.pug
-   * nav.pug
+   * index.pug - home page
+   * login.pug - login page
+   * register.pug - register page
+   * profile.pug - user profile
+   * upload.pug - upload post
+   * error.pug - error
+   * nav.pug - common navbar
+   * head.pug - common scripts
 
