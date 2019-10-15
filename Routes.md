@@ -24,6 +24,10 @@ This gets the register form.
 
 This submits the register form info.
 
+## POST `/upload/`
+
+This adds the gram to the logged-in user's feed.
+
 ## GET `/success/`?
 
 ## GET `/error/`?
@@ -31,6 +35,4 @@ This submits the register form info.
 ## GET `/accounts/edit`
 
 ## POST `/accounts/edit`
-
-## POST `/upload/`
 
