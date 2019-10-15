@@ -7,13 +7,15 @@
 
 ## GET `/login/`
 
+## POST `/login/`
+
 ## GET `/register/`
 
 ## POST `/register/`
 
-## GET `/success/`
+## GET `/success/`?
 
-## GET `/error/`
+## GET `/error/`?
 
 ## GET `/accounts/edit`
 
