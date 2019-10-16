@@ -1,12 +1,24 @@
 # Joins?
 
-LIKES = POST BANANA123 shows COUNT(LIKE_ID where POST_ID = BANANA123)
+
+PROFILE = SELECT * POSTS from user x
+
+FEED = SELECT * POSTS from all users
+
 
 ## `POSTS_LIKES` join
 
+—-> COUNT 
+
+LIKES = POST BANANA123 shows COUNT(LIKE_ID where POST_ID = BANANA123)
+
 ## `USERS_POSTS` join
 
+--> FEED
+
 ## `POSTS_COMMENTS` join
+
+--> COMMENTS UNDER POSTS
 
 # Tables
 
