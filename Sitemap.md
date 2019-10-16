@@ -26,8 +26,13 @@
 
 # Login: OAuth & Local, link to sigup
 
-* OAuth through Instagram
-* Local Strategy
+Local Stategy
+* FIELD: USERNAME
+* FIELD: PASSWORD
+* BUTTON: LOGIN
+OR OAuth
+* BUTTON/LINK: OAuth through Instagram
+
 
 # Register
 
