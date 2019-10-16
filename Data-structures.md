@@ -19,7 +19,6 @@
 * user_id INTEGER FOREIGN
 * image_path STRING
 * caption STRING
-* likes INTEGER
 
 ## `COMMENTS` table
 
