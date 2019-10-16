@@ -28,14 +28,16 @@ For comments under posts, it will be kind of like:
 
 ## `USERS` table
 
-* user_id INTEGER PRIMARY KEY
-* first_name STRING
-* last_name STRING
-* email STRING
-* password STRING
-* bio STRING
-* date_created TIMESTAMP
-* date_updated TIMESTAMP
+| COLUMN NAME  | DATA TYPE | ATTRIBUTES            |
+|--------------|-----------|-----------------------|
+| `user_id`      | integer   | not null, primary key |
+| `first_name`   | string    | not null              |
+| `last_name`    | string    | not null              |
+| `email`        | string    | not null, unique      |
+| `password`     | string    | not null, unique      |
+| `bio`          | string    | not null              |
+| `date_created` | timestamp | not null              |
+| `date_updated` | timestamp | not null              |
 
 ## `POSTS` table
 
