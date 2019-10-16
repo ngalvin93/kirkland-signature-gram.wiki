@@ -7,11 +7,13 @@
 
 ## Not logged in: OAuth, signup form, link to LOGIN
 
+* BUTTON: OAUTH
 * FIELD: USERNAME
 * FIELD: FIRSTNAME
 * FIELD: LASTNAME
 * FIELD: EMAIL
 * FIELD: PASSWORD
+* BUTTON: SIGN UP
 
 # User X profile
 
