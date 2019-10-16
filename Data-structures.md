@@ -8,17 +8,17 @@ FEED = SELECT * POSTS from all users
 
 ## `POSTS_LIKES` join
 
-—-> COUNT 
+For getting the count. 
 
 LIKES = POST BANANA123 shows COUNT(LIKE_ID where POST_ID = BANANA123)
 
 ## `USERS_POSTS` join
 
---> FEED
+For feed
 
 ## `POSTS_COMMENTS` join
 
---> COMMENTS UNDER POSTS
+For comments under posts
 
 # Tables
 
