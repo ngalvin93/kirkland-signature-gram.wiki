@@ -18,6 +18,9 @@
 
 # Login
 
+* OAuth through Instagram
+* Local Strategy
+
 # Register
 
 # Account (nice to have)
