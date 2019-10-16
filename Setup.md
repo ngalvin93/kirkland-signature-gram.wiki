@@ -1,7 +1,14 @@
-`psql`
+```
+psql
+```
 
 CREATE DATABASE gram
 
-`ngx knex migrate:latest`
+```
+ngx knex migrate:latest
+```
 
-`ngx knex seed:run`
+
+```
+ngx knex seed:run
+```
