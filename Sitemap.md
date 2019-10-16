@@ -7,13 +7,19 @@
 
 ## Not logged in: OAuth, signup form, link to LOGIN
 
+OAuth
 * BUTTON: OAUTH
+
+Signup
 * FIELD: USERNAME
 * FIELD: FIRSTNAME
 * FIELD: LASTNAME
 * FIELD: EMAIL
 * FIELD: PASSWORD
 * BUTTON: SIGN UP
+
+Link to login page
+* LINK: LOGIN
 
 # User X profile
 
@@ -26,10 +32,11 @@
 
 # Login: OAuth & Local, link to sigup
 
-Local Stategy
+Local Strategy
 * FIELD: USERNAME
 * FIELD: PASSWORD
 * BUTTON: LOGIN
+
 OR OAuth
 * BUTTON/LINK: OAuth through Instagram
 
