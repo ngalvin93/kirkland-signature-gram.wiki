@@ -1,5 +1,7 @@
 # Joins?
 
+LIKES = POST BANANA123 shows COUNT(LIKE_ID where POST_ID = BANANA123)
+
 ## `POSTS_LIKES` join
 
 ## `USERS_POSTS` join
