@@ -1,4 +1,4 @@
-# Joins?
+# Queries
 
 
 PROFILE = SELECT * POSTS from user x
@@ -8,21 +8,21 @@ Home page feed, posts from all users:
 FEED = SELECT * POSTS from all users
 
 
-## Count, maybe not a `POSTS_LIKES` join
+## Likes count
 
-For getting the count. 
+For getting the count. Maybe not a `POSTS_LIKES` join
 
 SELECT COUNT(*) FROM "Like" WHERE "postId" = 5;
 
-## `USERS_POSTS` join
+## Display posts for one user 
 
-Profile feeds, all posts from one user:
+May not need `USERS_POSTS` join. Profile feeds, all posts from one user:
 
 SELECT * FROM "Post" WHERE "userId" = 3 ~~~ ORDERBY created_at DESC
 
-## `POSTS_COMMENTS` join
+## Display comments under posts
 
-For comments under posts, it will be kind of like:
+May need `POSTS_COMMENTS` join. For comments under posts, it will be kind of like:
 
 SELECT "User.userId.firstName", "comment" FROM "Comment" WHERE "postId" = 5 ~~~ ORDERBY created_at DESC
 
