@@ -3,6 +3,8 @@
 
 PROFILE = SELECT * POSTS from user x
 
+Home page feed, posts from all users:
+
 FEED = SELECT * POSTS from all users
 
 
@@ -14,7 +16,7 @@ SELECT COUNT(*) FROM "Like" WHERE "postId" = 5;
 
 ## `USERS_POSTS` join
 
-Profile feed:
+Profile feeds, all posts from one user:
 
 SELECT * FROM "Post" WHERE "userId" = 3 ~~~ ORDERBY created_at DESC
 
