@@ -2,17 +2,22 @@
 
 ## If logged in: FEED
 
-ALL POSTS FOR ALL USERS
+* NAVBAR: HOME, ACCOUNT, LOGOUT
+* SHOW ALL POSTS FOR ALL USERS
 
 ## Not logged in: LOGIN, but pretty
 
-# User profile
+# User X profile
 
-AVATAR (nice to have)
-USERNAME
-FIRST NAME LAST NAME
-BIO
+* NAVBAR: HOME, ACCOUNT, LOGOUT
+* AVATAR (nice to have)
+* USERNAME
+* FIRST NAME LAST NAME
+* BIO
+* SHOW ALL POSTS FOR USER X
 
-ALL POSTS FOR USER
+# Login
 
-# 
+# Register
+
+# Account (nice to have)
