@@ -1,8 +1,12 @@
+# Joins?
+
 ## `POSTS_LIKES` join
 
 ## `USERS_POSTS` join
 
 ## `POSTS_COMMENTS` join
+
+# Tables
 
 ## `USERS` table
 
