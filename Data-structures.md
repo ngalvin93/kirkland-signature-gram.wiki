@@ -4,7 +4,7 @@
 
 Posts from all users:
 
-`SELECT * FROM "Post" ORDER BY created_at;`
+```SELECT * FROM "Post" ORDER BY created_at;```
 
 ## Post page: Likes count
 
