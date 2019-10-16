@@ -6,11 +6,11 @@ PROFILE = SELECT * POSTS from user x
 FEED = SELECT * POSTS from all users
 
 
-## `POSTS_LIKES` join
+## Count, maybe not a `POSTS_LIKES` join
 
 For getting the count. 
 
-LIKES = POST BANANA123 shows COUNT(LIKE_ID where POST_ID = BANANA123)
+SELECT COUNT(*) FROM "Like" WHERE "postId" = 5;
 
 ## `USERS_POSTS` join
 
