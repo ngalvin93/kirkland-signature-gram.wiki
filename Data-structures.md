@@ -14,13 +14,15 @@ SELECT COUNT(*) FROM "Like" WHERE "postId" = 5;
 
 ## `USERS_POSTS` join
 
-For feed
+Profile feed:
+
+SELECT * FROM "Post" WHERE "userId" = 3 ~~~ ORDERBY created_at DESC
 
 ## `POSTS_COMMENTS` join
 
 For comments under posts, it will be kind of like:
 
-SELECT "User.userId.firstName", "comment" FROM "Comment" WHERE "postId" = 5 ORDERBY created_at DESC
+SELECT "User.userId.firstName", "comment" FROM "Comment" WHERE "postId" = 5 ~~~ ORDERBY created_at DESC
 
 # Tables
 
