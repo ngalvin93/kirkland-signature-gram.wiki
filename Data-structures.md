@@ -20,9 +20,9 @@ May not need `USERS_POSTS` join. Profile feeds, all posts from one user:
 
 SELECT * FROM "Post" WHERE "userId" = 3 ~~~ ORDERBY created_at DESC
 
-## Display comments under posts
+## Display comments under posts: USERS_COMMENTS join
 
-May need `POSTS_COMMENTS` join. For comments under posts, it will be kind of like:
+For comments under posts, it will be kind of like:
 
 SELECT "User.userId.firstName", "comment" FROM "Comment" WHERE "postId" = 5 ~~~ ORDERBY created_at DESC
 
