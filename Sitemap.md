@@ -5,7 +5,13 @@
 * NAVBAR: HOME, ACCOUNT, LOGOUT
 * SHOW ALL POSTS FOR ALL USERS
 
-## Not logged in: LOGIN, but pretty
+## Not logged in: OAuth, signup form, link to LOGIN
+
+* FIELD: USERNAME
+* FIELD: FIRSTNAME
+* FIELD: LASTNAME
+* FIELD: EMAIL
+* FIELD: PASSWORD
 
 # User X profile
 
@@ -16,7 +22,7 @@
 * BIO
 * SHOW ALL POSTS FOR USER X
 
-# Login
+# Login: OAuth & Local, link to sigup
 
 * OAuth through Instagram
 * Local Strategy
