@@ -5,7 +5,7 @@
 | Objective                     | Technology |
 |-------------------------------|------------|
 | Runtime                       | Node       |
-| App framework                 | Express    |
+| App framework                 | [Express](https://expressjs.com/)    |
 | Middleware: file upload       | Multer     |
 | Middleware: authentication    | Passport   |
 | Middleware: SQL query builder | Knex       |
