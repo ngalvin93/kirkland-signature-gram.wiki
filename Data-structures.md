@@ -24,7 +24,7 @@ For comments under posts, it will be kind of like:
 
 `SELECT "[User.userId.firstName]", "comment" FROM "Comment" WHERE "postId" = 5 ORDER BY created_at;`
 
-# Tables
+# Schemata
 
 ## `USERS` table
 
