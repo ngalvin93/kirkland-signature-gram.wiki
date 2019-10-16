@@ -1,6 +1,8 @@
+## `POSTS_LIKES` join
 
+## `USERS_POSTS` join
 
-# Data structures
+## `POSTS_COMMENTS` join
 
 ## `USERS` table
 
