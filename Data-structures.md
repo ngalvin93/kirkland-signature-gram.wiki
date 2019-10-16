@@ -18,7 +18,9 @@ For feed
 
 ## `POSTS_COMMENTS` join
 
-For comments under posts
+For comments under posts, it will be kind of like:
+
+SELECT "User.userId.firstName", "comment" FROM "Comment" WHERE "postId" = 5 ORDERBY created_at DESC
 
 # Tables
 
