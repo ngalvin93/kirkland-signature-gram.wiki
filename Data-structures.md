@@ -30,8 +30,8 @@ LIKES = POST BANANA123 shows COUNT(LIKE_ID where POST_ID = BANANA123)
 * email STRING
 * password STRING
 * bio STRING
-* date_created DATE?
-* date_updated DATE?
+* date_created TIMESTAMP
+* date_updated TIMESTAMP
 
 ## `POSTS` table
 
@@ -52,5 +52,3 @@ LIKES = POST BANANA123 shows COUNT(LIKE_ID where POST_ID = BANANA123)
 
 * like_id INTEGER PRIMARY AUTOINCREMENT
 * post_id INTEGER FOREIGN
-* user_id INTEGER FOREIGN
-* date_created DATE?
