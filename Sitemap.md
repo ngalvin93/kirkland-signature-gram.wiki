@@ -51,3 +51,4 @@ OR OAuth
 [Model](https://www.instagram.com/p/B3z1MlQpmYF/)
 
 # Account (nice to have)
+[Model](https://www.instagram.com/accounts/edit/)
