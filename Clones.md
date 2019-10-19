@@ -21,4 +21,5 @@ From Colt Steele
 https://github.com/ccquach/mysql-bootcamp/tree/master/ig-clone
 
 
-
+***
+https://github.com/nicolaspiper/Instakilogram/wiki/Schema
