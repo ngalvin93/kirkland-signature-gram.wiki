@@ -2,11 +2,18 @@ https://github.com/deanlacap/Instagram-Clone
 
 Ruby, AWS, React-Redux
 
+
+***
+
 https://github.com/12Starlight/InstagramClone
 https://github.com/12Starlight/InstagramClone/blob/master/Full%20Stack%20Instagaram%20Project%20Schema/instagram_schema.md
 https://github.com/12Starlight/InstagramClone/wiki
 
 Rails, React-Redux?
 
+***
+
+* IG schema: https://github.com/Vheissu/Open-Source-Database-Schemas/blob/master/vheissu-instagram-schema.md
+* inspo: https://github.com/nethanelkohen/photoflow
 
 
