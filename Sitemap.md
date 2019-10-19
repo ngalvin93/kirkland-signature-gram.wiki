@@ -31,6 +31,7 @@ Link to login page
 * SHOW ALL POSTS FOR USER X
 
 # Login: OAuth & Local, link to sigup
+[Model](https://www.instagram.com/accounts/login/)
 
 Local Strategy
 * FIELD: USERNAME
@@ -42,5 +43,6 @@ OR OAuth
 
 
 # Register
+[Model](https://www.instagram.com/accounts/emailsignup/)
 
 # Account (nice to have)
