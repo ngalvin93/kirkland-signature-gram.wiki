@@ -6,6 +6,7 @@
 * SHOW ALL POSTS FOR ALL USERS
 
 ## Not logged in: OAuth, signup form, link to LOGIN
+[Model](https://www.instagram.com/)
 
 OAuth
 * BUTTON: OAUTH
@@ -22,6 +23,7 @@ Link to login page
 * LINK: LOGIN
 
 # User X profile
+[Model](https://www.instagram.com/accounts/login/)
 
 * NAVBAR: HOME, ACCOUNT, LOGOUT
 * AVATAR (nice to have)
