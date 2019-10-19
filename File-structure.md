@@ -1,6 +1,4 @@
 
-# File structure
-
 * /
    * app.js
 * /node_modules
