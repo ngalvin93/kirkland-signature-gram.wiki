@@ -12,7 +12,7 @@ ngx knex migrate:latest
 ```
 
 # Seed the database
-Seeds from https://next.json-generator.com/ or https://mockaroo.com
+Mock data from https://next.json-generator.com/ or https://mockaroo.com
 ```
 ngx knex seed:run
 ```
