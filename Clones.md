@@ -16,4 +16,9 @@ Rails, React-Redux?
 * IG schema: https://github.com/Vheissu/Open-Source-Database-Schemas/blob/master/vheissu-instagram-schema.md
 * inspo: https://github.com/nethanelkohen/photoflow
 
+***
+From Colt Steele
+https://github.com/ccquach/mysql-bootcamp/tree/master/ig-clone
+
+
 
