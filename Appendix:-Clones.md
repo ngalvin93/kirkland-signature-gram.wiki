@@ -42,3 +42,13 @@ Database: MongoDB and Mongoose
 Templates: Pug (formerly Jade) 
 Authentication: Passport.js 
 Client side: ES6 vanilla Javascript and Sass
+
+***
+https://github.com/FDMcreative/instagram-clone-ejs
+
+Mongo - For the database 
+Express - For the web-framework 
+EJS - For the client-side framework
+ Node - For the server-side language 
+Bootstrap 
+Gulp
