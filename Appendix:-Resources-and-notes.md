@@ -22,5 +22,11 @@ Express, EJS, Passport, _Mongo_
 
 ***
 
+Connecting Postgres and AWS
 https://aws.amazon.com/getting-started/tutorials/create-connect-postgresql-db/
 
+Maybe use Postico/pgAdmin for step 3?
+JDBC driver: https://jdbc.postgresql.org/download.html#current
+
+Driver: PostgreSQL (org.postgresql.Driver)
+URL: jdbc:postgresql://ksgramdb.c4xnrvbx8ux1.us-east-2.rds.amazonaws.com/ksgramdb??
