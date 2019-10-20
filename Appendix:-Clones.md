@@ -28,3 +28,8 @@ https://github.com/nicolaspiper/Instakilogram/wiki/Schema
 https://github.com/videlalvaro/cloudstagram
 
 Redis Node Mongo Redis RabbitMQ
+
+***
+https://github.com/dnori817/instagram-clone-app 
+
+Node.js Express PostgreSQL Sequelize Multer PassportJS Amazon S3 (Optional)
