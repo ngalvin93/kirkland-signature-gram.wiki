@@ -62,8 +62,10 @@ Node Express Passport Mongo Flash
 https://github.com/leoNeedsLeon/Insta_Clone
 
 multer passport flash mongo
+node express passport mongoose
 
 ***
-https://github.com/leoNeedsLeon/Insta_Clone
+http://nethanelkohen.com/photoflow
+https://whispering-taiga-72375.herokuapp.com/
 
-node express passport mongoose
+pug sequelize passport postgres aws s3
