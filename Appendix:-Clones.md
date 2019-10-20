@@ -52,3 +52,8 @@ EJS - For the client-side framework
  Node - For the server-side language 
 Bootstrap 
 Gulp
+
+***
+https://github.com/river-hermsen/instagram-clone
+
+Node Express Passport Mongo Flash
