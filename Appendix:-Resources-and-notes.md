@@ -39,4 +39,5 @@ URL: jdbc:postgresql://ksgramdb.c4xnrvbx8ux1.us-east-2.rds.amazonaws.com/ksgramd
 
 https://medium.com/@NatalieOlivo/how-to-create-and-connect-to-your-aws-rds-relational-database-services-instance-a48a1ae7f8fe
 
+https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToPostgreSQLInstance.html
 
