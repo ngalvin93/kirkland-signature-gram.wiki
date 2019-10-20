@@ -30,3 +30,5 @@ JDBC driver: https://jdbc.postgresql.org/download.html#current
 
 Driver: PostgreSQL (org.postgresql.Driver)
 URL: jdbc:postgresql://ksgramdb.c4xnrvbx8ux1.us-east-2.rds.amazonaws.com/ksgramdb??
+
+https://medium.com/@NatalieOlivo/how-to-create-and-connect-to-your-aws-rds-relational-database-services-instance-a48a1ae7f8fe
