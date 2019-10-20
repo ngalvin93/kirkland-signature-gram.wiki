@@ -23,3 +23,8 @@ https://github.com/ccquach/mysql-bootcamp/tree/master/ig-clone
 
 ***
 https://github.com/nicolaspiper/Instakilogram/wiki/Schema
+
+***
+https://github.com/videlalvaro/cloudstagram
+
+Redis Node Mongo Redis RabbitMQ
