@@ -57,3 +57,8 @@ Gulp
 https://github.com/river-hermsen/instagram-clone
 
 Node Express Passport Mongo Flash
+
+*** 
+https://github.com/leoNeedsLeon/Insta_Clone
+
+multer passport flash mongo
