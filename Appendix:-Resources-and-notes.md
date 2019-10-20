@@ -14,3 +14,8 @@ https://github.com/PacktPublishing/RESTful-API-Design-with-Node-Express-and-Mong
 
 https://www.udemy.com/course/the-ultimate-mysql-bootcamp-go-from-sql-beginner-to-expert/
 
+***
+
+https://github.com/bradtraversy/node_passport_login
+
+Express, EJS, Passport, Mongo
