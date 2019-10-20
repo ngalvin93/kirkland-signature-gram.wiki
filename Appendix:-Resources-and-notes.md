@@ -18,4 +18,9 @@ https://www.udemy.com/course/the-ultimate-mysql-bootcamp-go-from-sql-beginner-to
 
 https://github.com/bradtraversy/node_passport_login
 
-Express, EJS, Passport, Mongo
+Express, EJS, Passport, _Mongo_
+
+***
+
+https://aws.amazon.com/getting-started/tutorials/create-connect-postgresql-db/
+
