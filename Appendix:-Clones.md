@@ -33,3 +33,12 @@ Redis Node Mongo Redis RabbitMQ
 https://github.com/dnori817/instagram-clone-app 
 
 Node.js Express PostgreSQL Sequelize Multer PassportJS Amazon S3 (Optional)
+
+***
+https://github.com/afuh/pinstagram
+
+Node with Express (ES2017 async/await) 
+Database: MongoDB and Mongoose 
+Templates: Pug (formerly Jade) 
+Authentication: Passport.js 
+Client side: ES6 vanilla Javascript and Sass
