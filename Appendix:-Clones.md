@@ -62,3 +62,8 @@ Node Express Passport Mongo Flash
 https://github.com/leoNeedsLeon/Insta_Clone
 
 multer passport flash mongo
+
+***
+https://github.com/leoNeedsLeon/Insta_Clone
+
+node express passport mongoose
