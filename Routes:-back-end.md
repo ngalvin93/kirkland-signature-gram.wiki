@@ -11,4 +11,4 @@
 ## Likes
 
 * POST `/api/like/:post_id` for current user to like post
-* DELETE /api/post/:post_id/likes
+* DELETE `/api/post/:post_id/likes`
