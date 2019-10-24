@@ -1,9 +1,8 @@
 # Create the database
 ```
 psql
+CREATE DATABASE gram;
 ```
-
-CREATE DATABASE gram
 
 # Migrate
 
