@@ -22,19 +22,24 @@ https://github.com/ccquach/mysql-bootcamp/tree/master/ig-clone
 
 
 ***
-https://github.com/nicolaspiper/Instakilogram/wiki/Schema
+Instakilogram
+Schema: https://github.com/nicolaspiper/Instakilogram/wiki/Schema
+Routes: https://github.com/nicolaspiper/Instakilogram/wiki/Backend-Routes
 
 ***
+Cloudstagram
 https://github.com/videlalvaro/cloudstagram
 
 Redis Node Mongo Redis RabbitMQ
 
 ***
+Dnori817
 https://github.com/dnori817/instagram-clone-app 
 
 Node.js Express PostgreSQL Sequelize Multer PassportJS Amazon S3 (Optional)
 
 ***
+Pinstagram
 https://github.com/afuh/pinstagram
 
 Node with Express (ES2017 async/await) 
