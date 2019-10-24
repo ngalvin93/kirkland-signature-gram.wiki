@@ -1,13 +1,14 @@
 ## Posts
 
 * POST `/api/users` to create user?
-* DELETE `/api/posts/:id` to delete posts
+* DELETE `/api/posts/:post_id` to delete posts
 
 ## Comments
 
-* POST `/api/comment/:postid` to create comments
+* POST `/api/comment/:post_id` to create comments
 * DELETE ???
 
 ## Likes
 
-* POST `/api/like/:id` for current user to like post
+* POST `/api/like/:post_id` for current user to like post
+* DELETE /api/post/:post_id/likes
