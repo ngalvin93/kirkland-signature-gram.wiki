@@ -5,7 +5,8 @@
 
 ## Comments
 
-* POST `/api/comment/:id` to create comments
+* POST `/api/comment/:postid` to create comments
+* DELETE ???
 
 ## Likes
 
