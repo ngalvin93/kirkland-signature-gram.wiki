@@ -1,3 +1,8 @@
-## GET `/`
+## Posts
 
-domain.com/
+* POST `/api/users`
+* DELETE `/api/posts/:id
+
+## Comments
+
+
