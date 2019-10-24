@@ -1,5 +1,7 @@
 # Front page
 
+Alternative: (A) not logged in = signup, (B) logged in + followers = feed, (C) logged in + no followers = suggestions
+
 ## If logged in: FEED
 
 * NAVBAR: HOME, ACCOUNT, LOGOUT
