@@ -1,8 +1,8 @@
 Deanlacap https://github.com/deanlacap/Instagram-Clone
 
 * Tech: Ruby, AWS, React-Redux
-* Routes: https://github.com/deanlacap/Instagram-Clone/wiki/Front-End-Routes
-
+* Routes front: https://github.com/deanlacap/Instagram-Clone/wiki/Front-End-Routes
+* Routes back: https://github.com/deanlacap/Instagram-Clone/wiki/Back-End-Routes
 ***
 
 12Starlight https://github.com/12Starlight/InstagramClone
