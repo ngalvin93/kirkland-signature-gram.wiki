@@ -1,7 +1,7 @@
 ## Posts
 
 * POST `/api/users`
-* DELETE `/api/posts/:id
+* DELETE `/api/posts/:id`
 
 ## Comments
 
