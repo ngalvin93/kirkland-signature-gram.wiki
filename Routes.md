@@ -1,5 +1,7 @@
 [Routes folder](https://github.com/ngalvin93/kirkland-signature-gram/tree/master/routes) 
 
+Maybe test with Postman?
+
 ## GET `/`
 
 domain.com/
