@@ -5,7 +5,7 @@
 
 ## Comments
 
-* POST `/api/comment/:id` to post comments
+* POST `/api/comment/:id` to create comments
 
 ## Likes
 
