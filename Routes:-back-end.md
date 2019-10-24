@@ -6,3 +6,7 @@
 ## Comments
 
 * POST `/api/comment/:id` to post comments
+
+## Likes
+
+* POST `/api/like/:id` for current user to like post
