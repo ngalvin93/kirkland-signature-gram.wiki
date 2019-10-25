@@ -1,6 +1,10 @@
-## Posts
+## Users
 
 * POST `/api/users` to create user?
+
+## Posts
+
+* POST `/api/posts` to create posts
 * DELETE `/api/posts/:post_id` to delete posts
 
 ## Comments
